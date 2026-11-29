@@ -23,7 +23,7 @@ SQLITE_PATH = os.getenv("SQLITE_PATH", "support_copilot.db")
 
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "offline").lower()
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/api/chat")
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3.2")
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3:latest")
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.1-8b-instant")
 
